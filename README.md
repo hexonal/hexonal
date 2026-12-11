@@ -65,8 +65,8 @@ currently:  [AI product infra, secure MCP tooling]
 ```diff
 ? DapperLib/Dapper#2217   Avoid double-enumerating IEnumerable<T> in AsTableValuedParameter
 ? shiyu-coder/Kronos#382  fix: call .eval() on tokenizer and model in KronosPredictor
-? alecthomas/kong#629     Validate flags/positionals before the commands/nodes that own them
-? alecthomas/kong#630     Fix JSON resolver not finding camelCase keys nested in embedded structs
+? shiyu-coder/Kronos#384  feat(webui): preselect the accelerator the machine actually has
+? shiyu-coder/Kronos#383  fix(webui): do not expose the Flask debug console on 0.0.0.0 by default
 ```
 <!-- OPEN:END -->
 
